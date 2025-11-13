@@ -1,0 +1,45 @@
+# Ignore compiled object files
+*.o
+*.obj
+
+# Ignore compiled dynamic libraries
+*.so
+*.dll
+*.dylib
+
+# Ignore executable files
+*.exe
+*.out
+*.app
+
+# Ignore build directories
+/build/
+/bin/
+/debug/
+/release/
+
+# Ignore IDE/project files (commonly created by editors)
+.vscode/
+.idea/
+*.code-workspace
+
+# Ignore temporary or system files
+*.log
+*.tmp
+*.cache
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore CMake build artifacts (if you use CMake)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Optional: ignore test outputs
+/test_output/
